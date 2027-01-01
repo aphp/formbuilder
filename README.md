@@ -162,4 +162,4 @@ This strategy enables maintaining a single Docker image for multiple environment
 
 ## 📜 License
 
-This project is licensed under the [LICENSE](LICENSE.md) .
+BSD-style license with additional UCUM terms — see [LICENSE.md](LICENSE.md). Developed by AP-HP, based on the [NLM FormBuilder](https://github.com/LHNCBC/formbuilder-lhcforms).
